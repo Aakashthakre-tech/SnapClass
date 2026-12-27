@@ -1,3 +1,4 @@
+streamlit # Basic front-end
 # utilities
 numpy
 pandas
@@ -15,4 +16,7 @@ bcrypt # Hashing Methods -> Password Encoding
 segno # For QR 
 pillow # Helps in image preprocessing, resize, scale, transforms, rotate etc.
 
-streamlit # Basic front-end
+
+
+librosa # file editing, load, divide audio into segments audio file 
+resemblyzer # develops the embeddings of the voice
